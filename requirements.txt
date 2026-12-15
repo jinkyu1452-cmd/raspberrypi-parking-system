@@ -1,0 +1,8 @@
+# 제공 소스의 외부 import 기준. 원본에 버전 정보 없음.
+# Raspberry Pi OS의 Tkinter/GPIO 시스템 환경은 별도 준비.
+numpy
+opencv-python
+easyocr
+torch
+gpiozero
+lgpio; platform_system == "Linux"

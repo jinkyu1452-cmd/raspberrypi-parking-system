@@ -1,0 +1,35 @@
+
+# Build and local environment
+.vs/
+.vscode/
+**/bin/
+**/obj/
+**/x64/Debug/
+**/x64/Release/
+*.user
+*.suo
+.venv*/
+venv/
+.python311/
+__pycache__/
+.pytest_cache/
+node_modules/
+# Private settings and runtime data
+.env
+.env.local
+*.db
+*.sqlite*
+*.log
+*api_key*.txt
+*api_token*.txt
+credentials.json
+robot.yaml
+appsettings.Local.json
+# Download models separately; demo videos use Releases
+*.onnx
+*.pth
+*.pt
+easyocr_models/
+*.zip
+.DS_Store
+Thumbs.db
